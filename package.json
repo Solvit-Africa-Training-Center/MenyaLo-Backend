@@ -15,9 +15,9 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "pm2-runtime ecosystem.config.js",
-    "dev": "nodemon",
+    "build": "node init && tsc",
+    "start": "node init && pm2-runtime ecosystem.config.js",
+    "dev": "node init && nodemon",
     "test": "jest",
     "test:watch": "jest --watch",
     "db:migrate": "sequelize-cli db:migrate",

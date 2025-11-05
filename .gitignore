@@ -1,4 +1,3 @@
-.env
 .env.docker
 api-test.http
 node_modules/
@@ -9,3 +8,5 @@ logs/
 __test__
 uploads/
 .history
+src/api/v1/database/migrations/disabled/
+config.bat
